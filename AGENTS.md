@@ -1,7 +1,7 @@
 # AGENTS.md — Cockpit UI
 
     > Scope: project-local developer guide for `cockpit-ui`.
-    > Workspace rules live in [`../../AGENTS.md`](../../AGENTS.md); project metadata lives in [`../../docs/project-registry.yaml`](../../docs/project-registry.yaml).
+    > Workspace rules live in [`../../AGENTS.md`](https://github.com/starlink-awaken/omostation/blob/main/AGENTS.md); project metadata lives in [`../../docs/project-registry.yaml`](https://github.com/starlink-awaken/omostation/blob/main/docs/project-registry.yaml).
 
     ## Role
 
@@ -46,7 +46,7 @@ bun run lint
 
     ## SSOT Pointers
 
-    - Workspace architecture: [`../../ARCHITECTURE.md`](../../ARCHITECTURE.md)
-    - Layer index: [`../../LAYER-INDEX.md`](../../LAYER-INDEX.md)
-    - Project metadata: [`../../docs/project-registry.yaml`](../../docs/project-registry.yaml)
-    - Runtime state: [`../../.omo/state/system.yaml`](../../.omo/state/system.yaml)
+    - Workspace architecture: [`../../ARCHITECTURE.md`](https://github.com/starlink-awaken/omostation/blob/main/ARCHITECTURE.md)
+    - Layer index: [`../../LAYER-INDEX.md`](https://github.com/starlink-awaken/omostation/blob/main/LAYER-INDEX.md)
+    - Project metadata: [`../../docs/project-registry.yaml`](https://github.com/starlink-awaken/omostation/blob/main/docs/project-registry.yaml)
+    - Runtime state: [`../../.omo/state/system.yaml`](https://github.com/starlink-awaken/omostation/blob/main/.omo/state/system.yaml)
