@@ -50,3 +50,15 @@ bun run typecheck
 - [Changelog](CHANGELOG.md)
 - [License](LICENSE)
 - [Code of Conduct](CODE_OF_CONDUCT.md)
+
+---
+
+## 项目状态 (动态数据)
+
+| 指标 | 权威读源 | 说明 |
+|------|----------|------|
+| 版本 | `package.json` → `version` | 以 package.json 为准 |
+| 源文件数 | `find src -type f \( -name "*.ts" -o -name "*.js" \) \| wc -l` | 以实际文件为准 |
+| 测试文件数 | `find . -path ./node_modules -prune -o -name "*.test.*" -print \| wc -l` | 以实际文件为准 |
+
+> **doc-ssot 契约**: 上表数字均为易变事实, 不在本文件硬编码; 运行权威读源命令获取实时值。
