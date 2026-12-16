@@ -2,7 +2,7 @@
 
 > 本文档描述 cockpit-ui 与 eCOS 系统其他部分的边界：暴露的接口、依赖的上游、影响的下游。
 >
-> 系统全景参见：[`../../docs/PANORAMA.md`](https://github.com/starlink-awaken/omostation/blob/main/docs/PANORAMA.md)
+> 系统全景参见：[`https://github.com/starlink-awaken/omostation/blob/main/docs/PANORAMA.md`](https://github.com/starlink-awaken/omostation/blob/main/docs/PANORAMA.md)
 
 ---
 
