@@ -45,6 +45,9 @@ bun run typecheck
     ## SSOT Rules
 
     Runtime facts, counts, ports, health, and generated inventories are intentionally not maintained here. Use the workspace registries and project source as the truth.
+
+> 📖 **上手**：[`docs/GUIDE.md`](docs/GUIDE.md) · ▶️ **可运行示例**：[`examples/`](examples/)
+
 ## Project Governance
 
 - [Contributing](CONTRIBUTING.md)
