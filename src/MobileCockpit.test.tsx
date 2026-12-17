@@ -1,4 +1,4 @@
-import { describe, expect, it } from "bun:test";
+import { describe, expect, it } from "vitest";
 
 /** T8-02 verify: bun test — 组件契约 (导入即冒烟 + 数据面纯函数). */
 describe("MobileCockpit", () => {
